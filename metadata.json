@@ -1,0 +1,5 @@
+{
+  "name": "Emergency Info QR Generator",
+  "description": "An application to generate a personal QR code containing emergency contact information, including name, phone number, blood type, address, and an emergency contact.",
+  "requestFramePermissions": []
+}
